@@ -114,6 +114,61 @@ AI: "Let me check STATUS.md first..."
 
 **The user should NEVER need to update STATUS.md - that's your job.**
 
+## 🔬 Handling Discoveries & Adjustments
+
+**When you discover something during implementation that affects the plan:**
+
+### 1. Document the Discovery in STATUS.md
+
+Add to the "Discoveries & Adjustments" section:
+
+```markdown
+**Discovery: [Brief title]** (YYYY-MM-DD)
+- **Found:** [What you discovered]
+- **Impact:** [How it affects current/future work]
+- **Adjustment:** [What changed as a result]
+- **Issue:** #N (if created)
+```
+
+### 2. Determine Impact Level
+
+**Minor Impact** (affects current task only):
+
+- Document in STATUS.md
+- Adjust implementation
+- Continue with updated approach
+
+**Medium Impact** (affects upcoming tasks):
+
+- Document in STATUS.md
+- Create GitHub issue for tracking
+- Adjust upcoming tasks in "Next tasks" list
+- Continue but note the change
+
+**Major Impact** (changes overall direction):
+
+- Document in STATUS.md
+- Create GitHub issue
+- Add to "Key Decisions Made" in CLAUDE.md
+- **Ask user for approval** before proceeding
+
+### 3. When to Ask User
+
+**Always ask the user when:**
+
+- Discovery changes overall project direction
+- Discovery affects budget/timeline significantly
+- Discovery requires choosing between multiple approaches
+- Discovery blocks progress on current phase
+- You're unsure about the impact
+
+**Don't ask the user for:**
+
+- Minor implementation optimizations
+- Bug fixes discovered during testing
+- Performance improvements that don't change behavior
+- Refactoring that improves code quality
+
 ## 📝 Before Completing [Current Phase]
 
 - [ ] [Completion requirement 1]

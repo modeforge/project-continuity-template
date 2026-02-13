@@ -19,6 +19,10 @@
 ### Blocked
 - None
 
+### 🔬 Discoveries & Adjustments
+
+- *None this sprint - will be updated as discoveries are made*
+
 ---
 
 ## 📅 Upcoming Work (This Week)
