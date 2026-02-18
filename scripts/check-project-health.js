@@ -7,9 +7,8 @@
  * Usage: node scripts/check-project-health.js
  */
 
-import { readFileSync } from 'fs';
-import { execSync } from 'child_process';
-import { existsSync } from 'fs';
+const { readFileSync, existsSync } = require('fs');
+const { execSync } = require('child_process');
 
 console.log('🔍 Project Health Check\\n');
 
