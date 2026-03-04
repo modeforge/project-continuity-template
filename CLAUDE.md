@@ -43,7 +43,7 @@ Consult:
 1. **Budget:** [Budget constraint, e.g., "$20/month hard limit"]
 2. **Timeline:** [Timeline expectation, e.g., "Realistic 3-4 weeks per phase"]
 3. **Technology:** [Tech stack constraints, e.g., "Must use PostgreSQL, not NoSQL"]
-4. **Testing:** [Testing requirements, e.g., "All tests must pass before deployment"]
+4. **Testing:** [Testing requirements, e.g., "All tests must pass before deployment. Next.js API route tests require `/** @jest-environment node */` at the top of the test file — the default `jsdom` environment does not expose `Request`/`Response` globals and will throw `ReferenceError` even on Node 18+."]
 5. **Phases:** [Phase rules, e.g., "Must complete Phase 0 before Phase 1"]
 
 ## 📞 Key Decisions Made
@@ -51,6 +51,7 @@ Consult:
 1. **[Decision topic]:** [Decision made and reasoning]
 2. **[Decision topic]:** [Decision made and reasoning]
 3. **[Decision topic]:** [Decision made and reasoning]
+4. **Jest environment for API route tests (Next.js):** Add `/** @jest-environment node */` to any test file that imports Next.js API route handlers. The default `jsdom` environment does not expose `Request` or `Response` globals — tests will fail with `ReferenceError: Request is not defined` even in Node 18+. This is a Next.js + Jest gotcha, not a code bug.
 
 ## 🚀 When Starting a Session (MANDATORY WORKFLOW)
 
